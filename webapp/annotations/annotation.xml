@@ -21,6 +21,7 @@
                     <Collection>
                         <PropertyPath>AgencyId</PropertyPath>
                         <PropertyPath>TravelId</PropertyPath>
+                        <PropertyPath>CustomerId</PropertyPath>
                     </Collection>
                 </Annotation>
             </Annotations>
